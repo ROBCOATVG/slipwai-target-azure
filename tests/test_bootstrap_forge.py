@@ -67,6 +67,7 @@ class Scratch(unittest.TestCase):
         self.root = Path(directory.name)
         (self.root / "scripts").mkdir()
         (self.root / "scripts/forge.py").write_text(STUB, encoding="utf-8")
+        (self.root / "project.json").write_text('{"shape": "liner"}\n', encoding="utf-8")
         self.answer({})
 
     def answer(self, exits: dict[str, int], **answers) -> None:
